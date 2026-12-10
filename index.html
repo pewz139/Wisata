@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <!-- Agar tampilan menyesuaikan layar ponsel -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jati Ombo - Wisata Alam Keluarga di Parung Panjang</title>
+
+    <!-- Font Google: Fraunces (judul) dan Nunito (teks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGASI: tetap di atas layar, menjadi hijau solid saat di-scroll -->
+<nav>
+    <div class="logo">JATI <span>OMBO</span></div>
+    <!-- Tombol menu, hanya tampil di ponsel -->
+    <button class="menu-btn" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="wahana.html">Wahana</a></li>
+        <li><a href="lokasi.html">Lokasi</a></li>
+        <li><a href="mapping.html">Mapping</a></li>
+    </ul>
+</nav>
+
+<!-- HERO: bagian pembuka (headline, sub-headline, tombol ajakan).
+     style inline membuatnya selebar layar, karena section biasa dibatasi 1200px -->
+<section class="hero" style="max-width:none;margin:0">
+    <div class="hero-content">
+        <p class="small-title">WISATA ALAM &amp; REKREASI KELUARGA</p>
+        <h1>Di Antara Pohon Jati, Tawa Keluarga Menemukan Rumahnya</h1>
+        <p>Tinggalkan bising kota sejenak. Di Jati Ombo, Parung Panjang, anak-anak berlari bebas, orang tua bernapas lega, dan setiap detik jadi kenangan yang ingin diulang.</p>
+        <a href="wahana.html" class="btn">Mulai petualangan keluarga</a>
+    </div>
+</section>
+
+<!-- TENTANG: foto di kiri, teks cerita di kanan -->
+<section>
+    <div class="about-home">
+        <img src="jati.jpg" alt="Jalan setapak di antara pohon jati Jati Ombo">
+        <div>
+            <h2>Hari Minggu yang Terasa Seperti Petualangan</h2>
+            <p>Bayangkan jalan setapak yang diapit pohon jati menjulang, cahaya matahari jatuh lembut di sela daun, dan udara sejuk yang membuat napas terasa lebih ringan. Begitulah Jati Ombo menyambut Anda.</p>
+            <p>Ayah dan Ibu bisa bersantai di gazebo, sementara si kecil menemukan keajaibannya sendiri: bermain air, memanjat, berkenalan dengan hewan, sampai berfoto di lorong bunga. Jati Ombo adalah tempat cerita keluarga Anda bertambah satu bab yang manis.</p>
+            <br>
+            <a href="tentang.html" class="btn">Kenali Jati Ombo</a>
+        </div>
+    </div>
+</section>
+
+<!-- WAHANA UNGGULAN: 3 kartu. loading="lazy" = gambar dimuat saat mendekati layar -->
+<section>
+    <div class="title">
+        <p class="small-title">FAVORIT KELUARGA</p>
+        <h2>Tiga Tempat yang Paling Sering Diminta Anak-anak</h2>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <img src="kolam.jpg" alt="Kolam renang dengan seluncuran warna-warni" loading="lazy">
+            <div class="card-content">
+                <h3>Kolam dan Seluncuran</h3>
+                <p>Teriakan senang yang berujung cipratan! Kolam jernih dan seluncuran warna-warni bikin anak betah bermain air, orang tua ikut tertawa dari tepi kolam.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="spot.jpg" alt="Lorong bunga spot foto" loading="lazy">
+            <div class="card-content">
+                <h3>Lorong Bunga</h3>
+                <p>Lengkungan bunga dan lingkaran warna-warni di bawah rimbun pohon. Berdiri bersama, tersenyum, dan biarkan kamera menyimpan momennya.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="zoo.jpg" alt="Dinosaurus penarik kereta" loading="lazy">
+            <div class="card-content">
+                <h3>Playground dan Dino</h3>
+                <p>Jembatan jaring, seluncuran pelangi, dan seekor dinosaurus penarik kereta yang akan jadi cerita si kecil kepada teman-temannya.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ALASAN BERKUNJUNG: pita hijau tua berisi 3 poin -->
+<section class="info">
+    <div class="title">
+        <p class="small-title">KENAPA JATI OMBO?</p>
+        <h2>Satu Tempat, Semua Bisa Senang</h2>
+    </div>
+    <div class="info-box">
+        <div class="info-card"><div class="icon">🌳</div><h3>Teduh dan Sejuk</h3><p>Hutan jati yang asri membuat bermain seharian tetap nyaman.</p></div>
+        <div class="info-card"><div class="icon">🎢</div><h3>Seru untuk Semua Usia</h3><p>Dari anak-anak sampai orang tua, ada aktivitas yang pas.</p></div>
+        <div class="info-card"><div class="icon">🍽️</div><h3>Kuliner dan Oleh-oleh</h3><p>Perut kenyang dan tas penuh buah tangan sebelum pulang.</p></div>
+    </div>
+</section>
+
+<!-- AJAKAN AKHIR: latar foto jati -->
+<section class="cta">
+    <h2>Siap Menambah Satu Bab Cerita Keluarga?</h2>
+    <p>Buka setiap hari pukul 08.00 - 17.00 WIB. Kami tunggu Anda di Parung Panjang.</p>
+    <a href="lokasi.html" class="btn">Lihat lokasi</a>
+</section>
+
+<footer>
+    <h3>JATI <span>OMBO</span></h3>
+    <p>Wisata Alam &amp; Rekreasi Keluarga</p>
+    <br>
+    <p>© 2026 Wisata Alam Jati Ombo</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
